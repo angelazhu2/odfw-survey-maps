@@ -1,0 +1,7 @@
+# Only the Qualtrics images go online. Everything else stays local.
+*
+!.gitignore
+!README.md
+!maps/
+!maps/**
+.DS_Store
