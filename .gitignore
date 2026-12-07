@@ -1,7 +1,11 @@
-# Only the Qualtrics images go online. Everything else stays local.
+# Only the Qualtrics images, the shared basemap, and the Oregon outline go online. Everything else stays local.
 *
 !.gitignore
 !README.md
 !maps/
 !maps/**
+!scripts/
+!scripts/basemap.py
+!data/
+!data/oregon.geojson
 .DS_Store
